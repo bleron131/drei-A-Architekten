@@ -354,7 +354,7 @@ html:has(dialog[open]){overflow:hidden}
 }
 
 /* ---------- Projektansicht mit Seitenleiste ---------- */
-.p-layout{display:grid;gap:2rem;padding-top:calc(68px + 1.5rem);padding-bottom:clamp(3rem,8vw,6rem)}
+.p-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:2rem;padding-top:calc(68px + 1.5rem);padding-bottom:clamp(3rem,8vw,6rem)}
 .p-main{min-width:0}
 .side{border-block:1px solid var(--ink)}
 .side summary{display:flex;justify-content:space-between;align-items:center;min-height:52px;cursor:pointer;list-style:none;font-weight:500}
@@ -402,3 +402,6 @@ html:has(dialog[open]){overflow:hidden}
 }
 .rows .r-title{min-width:0;hyphens:auto;overflow-wrap:break-word}
 .side-group ul a{hyphens:auto;overflow-wrap:break-word}
+.p-head h1,.np-title{overflow-wrap:anywhere}
+.p-main .facts div{grid-template-columns:1fr;gap:.15rem;padding:.75rem 0}
+.p-main .facts dt{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
