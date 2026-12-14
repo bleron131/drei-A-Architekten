@@ -435,8 +435,8 @@ html:has(dialog[open]){overflow:hidden}
 .phases ul{grid-column:2;list-style:none;margin:.4rem 0 0;padding:0;color:var(--muted)}
 .phases ul li{padding:.15rem 0}
 .cv{display:grid;gap:1.25rem;padding:1.75rem 0;border-top:1px solid var(--line)}
-.cv .frame{max-width:150px}
-.cv .frame img{display:block}
+.cv .frame{width:150px;align-self:start}
+.cv .frame img{display:block;height:auto}
 .cv-body h3{margin:0 0 .3rem;font:400 1.4rem/1.2 var(--title);letter-spacing:-.02em}
 .cv-role{margin:0 0 .4rem;color:var(--muted)}
 .cv-body .lines{margin-top:1rem}
