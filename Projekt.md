@@ -119,3 +119,10 @@ Netlify liest `_headers`, Apache liest `.htaccess` (mod_headers nötig). Bei Git
 - **Logo:** Original-Logo (drei A Architekten · Architektur Altbauten Neubauten), freigestellt: `img/logo.webp` für hellen Grund, `img/logo-hell.webp` für dunklen Grund/Startbild.
 - **Bildqualität:** Die Originalbilder sind max. 500 px breit. 167 klare Fotos wurden mit Real-ESRGAN (x2plus) auf 1000 px gerechnet, die Startbilder mit x4plus. Pläne/Zeichnungen (118), kleine Bilder und Bilder, bei denen die KI messbar vom Original abwich (PSNR < 29 dB), sowie die Teamfotos bleiben im Original. Das macht Kanten und Flächen deutlich schärfer, erfindet aber keine echten Details. Für eine echte Veröffentlichung hochaufgelöste Originale beim Büro anfragen.
 - Quelle aller Inhalte: https://www.drei-a.ch/projekte/… (Stand Dezember 2026).
+
+## Überarbeitung 4 – Büro und Informationen
+- Neue Seiten `buero.html` (Unser Büro, Leistungen nach SIA 102, Team mit Werdegängen) und `informationen.html` (Das Bauvorhaben, Architektenhonorar, Baukosten, Altbauerhaltung, Minergie), Texte von drei-a.ch/dreia und drei-a.ch/informationen, nur Tippfehler korrigiert.
+- Gleiches Layout wie die Projektseiten: Seitenleiste mit beiden Bereichen, Abschnitte mit feinen Linien, Leistungsphasen nummeriert.
+- Navigation: Projekte, Büro, Informationen, Kontakt. Startseite verlinkt aus Büro- und Teamabschnitt auf die neuen Seiten.
+- Bilder: Büro-Foto und Leistungen-Visualisierung per Real-ESRGAN x2, die kleinen Bilder der Informationsseiten im Original (150 px).
+- Mehrwertsteuersatz 7.7 % aus dem Originaltext weggelassen (seit 2024 gilt 8.1 %).
