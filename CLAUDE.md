@@ -27,4 +27,9 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
 
 ## Kunde
 
-_(noch nicht ausgefüllt)_
+- **Name:** drei A Architekten GmbH, Seestrasse 1013, 8706 Meilen (CH), seit 1. Februar 2000
+- **Tätigkeit / Zielgruppe:** Architekturbüro für Umbauten, Wohnhäuser, Gewerbe- und Industriebauten; Bauherrschaften am Zürichsee und in Zürich
+- **Seiten:** Start (Hero, Intro, Projekte, Büro, Team, Kontakt), 3 Projektseiten, Impressum, Datenschutz
+- **Logo/Farben/Schriften:** Logo-Petrol #0084A8 (Marke), Graphit #191B1A, Kalkweiss #F8F8F4, Petrol #005D77, Sichtbeton #E6E9E5; Space Grotesk (Titel) + DM Sans (Text), lokal in `fonts/`
+- **Sprache:** Deutsch (Schweiz, ss statt ß)
+- **Status:** Demo-Entwurf von Bleron Mustafa (nicht offiziell, `noindex`). Seite liegt im Repo-Root; Doku in `Projekt.md`. Originalbilder nur 500 px breit – für scharfe Hero-Bilder hochaufgelöste Fotos beim Büro anfragen.
