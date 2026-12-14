@@ -110,3 +110,12 @@ Netlify liest `_headers`, Apache liest `.htaccess` (mod_headers nötig). Bei Git
 
 ### Test (Chromium, lokaler HTTP-Server)
 375 × 812, 768 × 1024, 1440 × 900 – kein horizontales Scrollen, keine Konsolenfehler, keine externen Anfragen, alle internen Links und Anker vorhanden, je Seite genau eine H1, alle Bilder mit alt, Handy-Menü, Escape, Bildansicht, Ansicht ohne JavaScript geprüft.
+
+
+## Überarbeitung 3 – komplettes Projektarchiv, Original-Logo, schärfere Bilder
+- **Alle 89 Projekte** der Originalseite übernommen (Titel, Untertitel wie «Architekt: …», Beschreibungstexte, alle 310 Bilder mit Bildunterschriften), gegliedert in die 7 Obertitel Architektur, Historische Bauten, Wettbewerb, Studie, Planung, Visualisierung, Ausstellungsgestaltung.
+- **projekte.html:** Übersicht aller Projekte nach Obertiteln mit Sprunglinks.
+- **projekte/<name>.html:** Projektansicht mit Seitenleiste (alle Projekte nach Obertitel, aktuelles markiert, bleibt beim Scrollen stehen). Auf dem Handy als aufklappbare Liste «Alle Projekte».
+- **Logo:** Original-Logo (drei A Architekten · Architektur Altbauten Neubauten), freigestellt: `img/logo.webp` für hellen Grund, `img/logo-hell.webp` für dunklen Grund/Startbild.
+- **Bildqualität:** Die Originalbilder sind max. 500 px breit. Alle Projektbilder wurden mit Real-ESRGAN (x2plus, KI-Hochskalierung) auf 1000 px gerechnet, Startbilder und Teamfotos mit x4plus. Das macht Kanten und Flächen deutlich schärfer, erfindet aber keine echten Details. Für eine echte Veröffentlichung hochaufgelöste Originale beim Büro anfragen.
+- Quelle aller Inhalte: https://www.drei-a.ch/projekte/… (Stand Dezember 2026).
