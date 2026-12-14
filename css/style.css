@@ -405,3 +405,4 @@ html:has(dialog[open]){overflow:hidden}
 .p-head h1,.np-title{overflow-wrap:anywhere}
 .p-main .facts div{grid-template-columns:1fr;gap:.15rem;padding:.75rem 0}
 .p-main .facts dt{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
+.hero-cap{white-space:nowrap}
