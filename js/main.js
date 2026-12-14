@@ -161,3 +161,18 @@
     });
   }
 })();
+
+/* Seitenleiste der Projekte: auf grossen Bildschirmen offen, aktuelles Projekt sichtbar */
+(function () {
+  'use strict';
+  var side = document.querySelector('[data-side]');
+  if (!side) { return; }
+  var wide = window.matchMedia('(min-width: 1000px)');
+  var sync = function () { if (wide.matches) { side.open = true; } };
+  sync();
+  wide.addEventListener('change', sync);
+  var current = side.querySelector('[aria-current="page"]');
+  if (current && wide.matches) {
+    side.scrollTop = Math.max(0, current.offsetTop - side.clientHeight / 2);
+  }
+})();
