@@ -406,3 +406,7 @@ html:has(dialog[open]){overflow:hidden}
 .p-main .facts div{grid-template-columns:1fr;gap:.15rem;padding:.75rem 0}
 .p-main .facts dt{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
 .hero-cap{white-space:nowrap}
+.hours{margin:0 0 0;display:grid;gap:.75rem}
+.hours div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;padding-top:.75rem;border-top:1px solid currentColor;border-top-color:rgba(127,127,127,.35)}
+.hours dt{margin:0}
+.hours dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
