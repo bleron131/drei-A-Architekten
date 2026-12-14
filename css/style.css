@@ -149,8 +149,8 @@ a.frame:hover img{transform:scale(1.03)}
 /* Team */
 .team{padding-block:clamp(4rem,10vw,9rem)}
 .people{display:grid;grid-template-columns:repeat(2,1fr);gap:2.5rem 1rem}
-.person .frame{aspect-ratio:150/189;max-width:220px}
-.person img{filter:grayscale(1)}
+.person .frame{aspect-ratio:150/189;max-width:150px}
+.person img{display:block}
 .person:nth-child(even){margin-top:3rem}
 .person figcaption{margin-top:.9rem;font-size:.9rem;line-height:1.45;color:var(--muted)}
 .person strong{display:block;color:var(--ink);font:400 1.15rem/1.2 var(--title);letter-spacing:-.02em;margin-bottom:.25rem}
